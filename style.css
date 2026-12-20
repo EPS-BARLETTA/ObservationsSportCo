@@ -94,3 +94,11 @@ body.terrain-focus{background:#f5f7f2}.terrain-focus header,.terrain-focus .topb
 .peer-card .criterion>.student-levels button{min-height:44px;padding:5px}
 .student-collective{padding:12px}
 @media(max-width:520px){.peer-card:not(.student-collective),.student-team-criteria{grid-template-columns:1fr}}
+
+/* Ouverte depuis Mon Carnet de bord EPS : la classe, la date et l'appel sont gérés par le carnet. */
+.carnet-embedded .topbar label:has(#classSelect),.carnet-embedded .topbar label:has(#sessionSelect),.carnet-embedded .home-switch,
+.carnet-embedded [data-action="class-dialog"],.carnet-embedded [data-action="new-session"],.carnet-embedded [data-action="delete-class"],
+.carnet-embedded [data-action="delete-session"],.carnet-embedded [data-action="settings"],.carnet-embedded [data-action="presence"],
+.carnet-embedded [data-action="repair-roster"],.carnet-embedded [data-action="import"],.carnet-embedded [data-action="fullscreen"],
+.carnet-embedded .card:has(>.row [data-action="peer-entry"]){display:none!important}
+.carnet-embedded .carnet-error{color:#a3271b;font-weight:700}

@@ -66,3 +66,7 @@ Mode terrain : masquer l’en-tête, la préparation et les menus pour conserver
 ## Version 1.8
 
 Observation ouverte directement dans une vue épurée : équipes en onglets, chrono de séance compact dans le coin, stable lors des changements d’équipe, élèves et collectif dans la même grille. Choix de l’adversaire sur place, score +/− en un toucher pour chaque équipe ; la sélection retrouve le dernier match de la paire, Nouveau match crée une rencontre distincte. Réglages et anciens matchs repliés. Aucun panneau flottant sur les cartes.
+
+## Version 1.24 · Mon Carnet de bord EPS
+
+Ouverte depuis le carnet, l’application reçoit la classe et l’appel du jour (`carnet-bridge.js`, `carnet-mode.js`). Les absents et les dispensés ne peuvent pas être observés. Les équipes et les critères sont repris à la séance suivante du cycle. Chaque élève reçoit dans sa fiche son équipe, ses matchs, ses observations et les remarques. Les classes enregistrées dans l’application autonome ne sont ni lues ni modifiées. Ouverte seule, l’application est inchangée.
